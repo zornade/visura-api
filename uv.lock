@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -17,8 +17,8 @@ overrides = [
 
 [[package]]
 name = "aecs4u-auth"
-version = "1.26.1"
-source = { git = "https://github.com/aecs4u/aecs4u-auth.git?branch=main#e6b32353af3d78c3ebcefa280499f88e8a68485d" }
+version = "1.27.0"
+source = { git = "https://github.com/aecs4u/aecs4u-auth.git?branch=main#0f6b6118084e5d2608ad2be84b746bc37c3cc4b9" }
 dependencies = [
     { name = "aiosqlite" },
     { name = "bcrypt" },
@@ -42,7 +42,7 @@ dependencies = [
     { name = "python-multipart" },
     { name = "qrcode" },
     { name = "respx" },
-    { name = "sqlalchemy" },
+    { name = "sqlalchemy", extra = ["asyncio"] },
     { name = "sqlmodel" },
     { name = "starlette" },
     { name = "structlog" },
@@ -4853,7 +4853,6 @@ version = "8.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
-    { name = "pillow" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/8f/b2/7fc2931bfae0af02d5f53b174e9cf701adbb35f39d69c2af63d4a39f81a9/qrcode-8.2.tar.gz", hash = "sha256:35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c", size = 43317, upload-time = "2025-05-01T15:44:24.726Z" }
 wheels = [
@@ -5522,7 +5521,7 @@ requires-dist = [
     { name = "typst", specifier = ">=0.14" },
     { name = "uvicorn", specifier = ">=0.32.0" },
 ]
-provides-extras = ["floor-plan-ocr", "mcp", "browser", "dev"]
+provides-extras = ["floor-plan-ocr", "assistant", "mcp", "agent", "browser", "dev"]
 
 [package.metadata.requires-dev]
 dev = [

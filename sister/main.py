@@ -774,6 +774,7 @@ try:
             cookie_name=auth_config.session_cookie_name,
             secret_getter=lambda: auth_config.effective_session_secret,
         )
+        from sister.cookie_consent_store import cookie_consent_store
         auth_setup = setup_auth(
             app,
             config=auth_config,
@@ -783,6 +784,7 @@ try:
             # templates reference the complete demo/static bundle instead.
             mount_static=False,
             setup_exception_handlers=False,
+            consent_store=cookie_consent_store,
         )
         _auth_static_dir = Path(aecs4u_auth.__file__).parent / "demo" / "static"
         if _auth_static_dir.is_dir():

@@ -25,7 +25,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "aecs4u-auth>=1.19.0",  # no [browser]: Playwright is not a production dependency (see the browser extra / dev group)
+    "aecs4u-auth>=1.27.0",  # no [browser]: Playwright is not a production dependency (see the browser extra / dev group)
     "aecs4u-domain>=0.12.0",
     "aecs4u-email>=1.0.0",
     "aecs4u-storage>=0.2.0",  # company Google Drive for the shared reports (drive_share.py)
@@ -71,7 +71,7 @@ agent = [
 ]
 # Portal automation and UI audits need Playwright; they run on a workstation next to the shared Chrome, never in production.
 browser = [
-    "aecs4u-auth[browser]>=1.19.0",
+    "aecs4u-auth[browser]>=1.27.0",
 ]
 dev = [
     "pytest>=7.0",
@@ -161,7 +161,7 @@ DEP001 = [
 
 [dependency-groups]
 dev = [
-    "aecs4u-auth[browser]>=1.19.0",  # Playwright for local portal sessions and UI audits
+    "aecs4u-auth[browser]>=1.27.0",  # Playwright for local portal sessions and UI audits
     "pytest>=9.0.3",
     "pytest-asyncio>=1.4.0",
     "pytest-cov>=7.1.0",
