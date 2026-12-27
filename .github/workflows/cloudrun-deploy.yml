@@ -8,8 +8,9 @@ on:
 permissions:
   contents: read
   id-token: write
+  actions: read
 
 jobs:
   deploy:
-    uses: aecs4u/aecs4u.github.io/.github/workflows/cloudrun-deploy.yml@a71b8f7019ada706bedeceaf0500cfea11b56c7c
+    uses: aecs4u/aecs4u.github.io/.github/workflows/cloudrun-deploy.yml@main
     secrets: inherit
